@@ -146,21 +146,16 @@ function Login({ onGoogleLogin, onTraditionalLogin }) {
             />
             <span className="ml-2 text-sm text-gray-600">Remember me</span>
           </label>
-          <button
-            type="button"
-            onClick={handleSomething}
+          <span
             style={{
-              background: "none",
-              border: "none",
               color: "#6366f1",
               cursor: "pointer",
               textDecoration: "underline",
-              padding: 0,
-              font: "inherit",
+              fontSize: "0.9rem",
             }}
           >
             Forgot Password?
-          </button>
+          </span>
         </div>
 
         <Button
