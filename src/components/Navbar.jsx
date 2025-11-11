@@ -2,7 +2,7 @@ function Navbar({ userName, activeView, onViewChange, onLogout }) {
   return (
     <nav className="navbar">
       <div className="navbar-content">
-        <div className="logo">💰 ExpenseTracker</div>
+        <div className="logo">ExpenseTracker</div>
 
         <div className="nav-tabs">
           <button
